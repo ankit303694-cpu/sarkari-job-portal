@@ -1087,5 +1087,16 @@
     "verified": false,
     "autoUpdated": true,
     "updatedAt": "2026-11-21T05:26:54.075Z"
+  },
+  {
+    "id": "auto-325d83456db47501",
+    "title": "Archives arrow_right_alt",
+    "url": "https://www.upsc.gov.in/archived-advertisements/",
+    "type": "latest",
+    "source": "UPSC",
+    "status": "pending_verification",
+    "verified": false,
+    "autoUpdated": true,
+    "updatedAt": "2026-12-08T23:01:10.568Z"
   }
 ]
